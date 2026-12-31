@@ -54,7 +54,7 @@ const AuthenticationSuccess = () => {
         Service disponible 24h/24 et 7j/7
       </p>
       <p className="text-blue-800 text-lg font-semibold">
-        0033 780 949 990
+        0033 777 844 164
       </p>
     </div>
   </div>
